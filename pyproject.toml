@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qutaq-autostart"
+version = "0.1.0"
+description = "Startup applications manager for Qutaq Desktop"
+requires-python = ">=3.10"
+dependencies = ["PyQt6>=6.4"]
+
+[project.scripts]
+qutaq-autostart = "autostart:main"
+
+[project.urls]
+Homepage = "https://github.com/Qutaq-Linux/qutaq-autostart"
+Repository = "https://github.com/Qutaq-Linux/qutaq-autostart"
+
+[tool.setuptools]
+py-modules = ["autostart"]
+
+[tool.setuptools.data-files]
+"share/applications" = ["qutaq-autostart.desktop"]
+"share/qutaq-autostart/translations" = ["translations/*.qm"]

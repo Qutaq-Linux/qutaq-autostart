@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Name=Startup Applications
+Name[ru]=Автозагрузка приложений
+Name[uk]=Автозапуск програм
+GenericName=Startup Applications Manager
+GenericName[ru]=Менеджер автозагрузки
+GenericName[uk]=Менеджер автозапуску
+Comment=Configure startup applications
+Comment[ru]=Настройка автозагрузки приложений
+Comment[uk]=Налаштування автозапуску програм
+Exec=qutaq-autostart
+TryExec=qutaq-autostart
+Icon=preferences-system-session
+Terminal=false
+StartupNotify=true
+Categories=Settings;DesktopSettings;
